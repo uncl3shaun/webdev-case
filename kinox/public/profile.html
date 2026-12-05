@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Профиль — KINOX</title>
+  <meta name="description" content="KINOX — фильмдер, сериалдар және мультфильмдер онлайн. Топ 2 оқу жобасы.">
+  <meta name="theme-color" content="#12100f">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Display:ital,wght@0,600;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="profile">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="page-hero-bg"><img src="/img/backdrops/b19.jpg" alt=""></div>
+      <div class="wrap">
+        <nav class="crumbs"><a href="/">Басты</a><span>Менің профилім</span></nav>
+        <div class="profile-head" id="profile-head">
+          <span class="avatar avatar-lg" id="pr-avatar">?</span>
+          <div>
+            <p class="kicker" id="pr-kicker">Профиль</p>
+            <h1 id="pr-name">Менің профилім</h1>
+            <p class="muted" id="pr-sub"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap" id="profile-box">
+        <div class="stats-grid" id="pr-stats" style="margin-bottom:2.6rem"></div>
+        <div class="page-layout right">
+          <div class="panel">
+            <h3>Профильді өзгерту</h3>
+            <form class="form" id="profile-form" novalidate>
+              <div class="field"><label for="pr-display">Атыңыз</label><input class="input" id="pr-display"></div>
+              <div class="field"><label for="pr-bio">Өзіңіз туралы</label><textarea class="textarea" id="pr-bio" maxlength="300"></textarea><span class="counter" id="pr-counter">0 / 300</span></div>
+              <div class="field"><span class="label">Аватар түсі</span><div class="color-picker" id="pr-colors"></div></div>
+              <div class="errors is-hidden" id="pr-errors"></div>
+              <div><button class="btn btn-primary" type="submit">Сақтау</button></div>
+            </form>
+          </div>
+          <aside class="sidebar">
+            <div class="panel">
+              <p class="panel-title">Тариф</p>
+              <h3 id="pr-plan">—</h3>
+              <a class="btn btn-ghost btn-small" href="/plans">Тарифті ауыстыру</a>
+            </div>
+            <div class="panel">
+              <p class="panel-title">Жылдам сілтемелер</p>
+              <div class="chips">
+                <a class="chip" href="/favorites">Менің тізімім</a>
+                <a class="chip" href="/history">Тарих</a>
+                <a class="chip" id="pr-public" href="/users">Жария профиль</a>
+                <button class="chip" data-open="switch">Ауыстыру</button>
+                <button class="chip" data-open="logout">Шығу</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/profile.js"></script>
+</body>
+</html>

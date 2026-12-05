@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Көру — KINOX</title>
+  <meta name="description" content="KINOX — фильмдер, сериалдар және мультфильмдер онлайн. Топ 2 оқу жобасы.">
+  <meta name="theme-color" content="#12100f">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Display:ital,wght@0,600;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="watch" data-solid>
+  <div id="site-header"></div>
+
+  <main id="main" class="player-page">
+    <div class="player" id="player">
+      <img id="w-image" src="" alt="">
+      <div class="player-top"><b id="w-top-title"></b><a class="btn btn-ghost btn-small" id="w-back" href="/">Фильм бетіне</a></div>
+      <div class="player-center"><button class="lightbox-play" id="w-play-big" aria-label="ойнату"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></button></div>
+      <div class="player-bar">
+        <div class="player-track" id="w-track"><i id="w-fill" style="width:0%"></i></div>
+        <div class="player-controls">
+          <button id="w-play" aria-label="ойнату"></button>
+          <button id="w-back10" aria-label="10 секунд артқа"></button>
+          <button id="w-next" aria-label="келесі бөлім" class="is-hidden"></button>
+          <span id="w-time">0:00 / 0:00</span>
+          <span class="spacer"></span>
+          <span class="q">4K</span>
+          <span class="q">KAZ</span>
+          <button id="w-full" aria-label="толық экран"></button>
+        </div>
+      </div>
+      <div class="paywall is-hidden" id="w-paywall"></div>
+    </div>
+
+    <section class="section">
+      <div class="wrap page-layout right">
+        <div>
+          <p class="meta-line" id="w-meta"></p>
+          <h1 style="font-size:var(--fs-800);font-weight:900;margin-bottom:.6rem" id="w-title"></h1>
+          <p class="muted" id="w-episode"></p>
+          <p class="body-text" id="w-desc"></p>
+          <div class="title-actions" id="w-actions"></div>
+        </div>
+        <aside class="panel is-hidden" id="w-episodes-panel">
+          <p class="panel-title">Бөлімдер</p>
+          <div class="tabs" id="w-seasons"></div>
+          <div class="list" id="w-episodes" style="max-height:420px;overflow-y:auto"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head"><div><p class="kicker">Келесі</p><h2>Осыдан кейін көріңіз</h2></div></div>
+        <div class="row-wrap"><div class="row-track" id="w-similar"></div></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/watch.js"></script>
+</body>
+</html>

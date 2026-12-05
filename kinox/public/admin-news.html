@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Жаңалықтар — KINOX әкімші</title>
+  <meta name="description" content="KINOX — фильмдер, сериалдар және мультфильмдер онлайн. Топ 2 оқу жобасы.">
+  <meta name="theme-color" content="#12100f">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Display:ital,wght@0,600;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="admin" data-solid>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <div class="wrap admin-layout">
+      <nav class="admin-nav" id="admin-nav"></nav>
+      <div id="admin-content">
+        <div class="admin-title"><div><p class="kicker">Әкімші панелі</p><h1>Жаңалықтар</h1></div></div>
+        <div class="panel" style="margin-bottom:1.6rem">
+          <h3>Жаңалық жариялау</h3>
+          <form class="form" id="news-form" novalidate>
+            <div class="field"><label for="n-title">Тақырыбы</label><input class="input" id="n-title"></div>
+            <div class="field"><label for="n-summary">Қысқаша</label><input class="input" id="n-summary"></div>
+            <div class="field"><label for="n-body">Мәтін (абзацтарды бос жолмен бөліңіз)</label><textarea class="textarea" id="n-body"></textarea></div>
+            <div class="field"><label for="n-image">Сурет</label><select class="select" id="n-image"></select></div>
+            <div class="errors is-hidden" id="n-errors"></div>
+            <div><button class="btn btn-primary" type="submit">Жариялау</button></div>
+          </form>
+        </div>
+        <div class="list" id="an-list"></div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/admin-common.js"></script>
+  <script src="/js/pages/admin-news.js"></script>
+</body>
+</html>

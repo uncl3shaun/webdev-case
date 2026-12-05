@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Тіркелу — KINOX</title>
+  <meta name="description" content="KINOX — фильмдер, сериалдар және мультфильмдер онлайн. Топ 2 оқу жобасы.">
+  <meta name="theme-color" content="#12100f">
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Display:ital,wght@0,600;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body data-page="signup">
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="title-hero" style="min-height:100vh;align-items:center">
+      <div class="hero-media"><img src="/img/backdrops/b5.jpg" alt=""></div>
+      <div class="hero-scrim"></div>
+      <div class="wrap" style="position:relative;z-index:2;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;align-items:center">
+        <div>
+          <p class="kicker">KINOX</p>
+          <h1 class="hero-title" style="font-size:clamp(2.6rem,1rem + 5vw,5rem)">Кино<em>Әлем киносы, аңыз сериалдар және қазақ фильмдері — бір жерде.</em></h1>
+        </div>
+        <div class="modal-dialog" style="animation:none;width:100%;max-width:480px;justify-self:end">
+          <p class="kicker">Тіркелу</p>
+          <h2>KINOX-қа қосылыңыз</h2>
+          <p class="lead">Логин мен атыңызды жазыңыз — болды. Тегін тариф бірден қосылады.</p>
+          <form class="form" id="page-signup-form" novalidate>
+              <div class="field"><label for="ps-username">Логин</label><input class="input" id="ps-username" autocomplete="off" placeholder="латынша: aidar_01"><span class="field-hint">3–20 таңба: a-z, 0-9 және _</span></div>
+              <div class="field"><label for="ps-name">Атыңыз</label><input class="input" id="ps-name" autocomplete="off" placeholder="Айдар"></div>
+              <div class="errors is-hidden" id="ps-errors"></div>
+              <button class="btn btn-primary btn-block" type="submit">Тіркелу</button>
+            </form>
+            <p class="modal-foot">Аккаунтыңыз бар ма? <a href="/login">Кіру</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="/js/app.js"></script>
+  <script src="/js/pages/auth.js"></script>
+</body>
+</html>
